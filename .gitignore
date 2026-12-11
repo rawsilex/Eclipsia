@@ -1,0 +1,11 @@
+node_modules/
+build/
+dist/
+coverage/
+.cloudflare/
+.wrangler/
+.playwright-cli/
+.DS_Store
+*.log
+.env*
+!.env.example

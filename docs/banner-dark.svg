@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-label="Eclipsia — Edge-backed Nuvio Plugin Manifest Platform">
+  <defs>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+    <radialGradient id="glow-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(216 180) rotate(90) scale(220 340)">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-line-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0" />
+      <stop offset="30%" stop-color="#22C55E" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FAFAFA" stop-opacity="0.08" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="360" rx="20" fill="#09090B" />
+  <rect width="1280" height="360" rx="20" fill="url(#grid-dark)" />
+  <rect width="1280" height="360" rx="20" fill="url(#glow-dark)" />
+  <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="19.25" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5" />
+
+  <!-- Subtle architectural node rings on right -->
+  <circle cx="1090" cy="180" r="132" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" />
+  <circle cx="1090" cy="180" r="88" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="4 6" />
+  <circle cx="1090" cy="180" r="44" stroke="#22C55E" stroke-opacity="0.35" stroke-width="1.25" />
+  <circle cx="1090" cy="180" r="5" fill="#22C55E" />
+  <circle cx="1002" cy="180" r="3.5" fill="#FAFAFA" fill-opacity="0.45" />
+  <circle cx="1178" cy="180" r="3.5" fill="#FAFAFA" fill-opacity="0.45" />
+  <circle cx="1090" cy="92" r="3.5" fill="#FAFAFA" fill-opacity="0.45" />
+  <circle cx="1090" cy="268" r="3.5" fill="#FAFAFA" fill-opacity="0.45" />
+
+  <!-- Optical Eclipsia Eclipse Mark -->
+  <g transform="translate(96, 118)">
+    <rect width="124" height="124" rx="28" fill="#111114" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5" />
+    <circle cx="62" cy="62" r="36" stroke="#FAFAFA" stroke-width="4" opacity="0.22" />
+    <path d="M68.2 26.6A36 36 0 1 0 97.4 68.2A28.4 28.4 0 1 1 68.2 26.6Z" fill="#FAFAFA" />
+  </g>
+
+  <!-- Primary Typography -->
+  <g transform="translate(256, 134)">
+    <g>
+      <rect x="0" y="-26" width="214" height="26" rx="13" fill="#111114" stroke="#FFFFFF" stroke-opacity="0.12" />
+      <circle cx="15" cy="-13" r="3.5" fill="#22C55E" />
+      <text x="28" y="-9" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.04em">CLOUDFLARE WORKERS EDGE</text>
+    </g>
+
+    <text x="0" y="54" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="600" letter-spacing="-0.035em">Eclipsia</text>
+
+    <text x="2" y="92" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.01em">Lean Nuvio plugin manifests, compiled at the edge — zero login.</text>
+
+    <rect x="0" y="116" width="540" height="1.5" fill="url(#accent-line-dark)" />
+
+    <text x="2" y="142" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" letter-spacing="0.03em">HONO · D1 · KV · CACHE API · REACT 19 · TAILWIND V4</text>
+  </g>
+</svg>
